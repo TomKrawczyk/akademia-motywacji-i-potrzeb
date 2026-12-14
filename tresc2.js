@@ -198,3 +198,17 @@ Dopiero teraz rozmowa ma sens. Struktura: co daje energię, co ją odbiera, co z
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '09': ['img/mot-lancioni.svg', 'Czynniki wewnętrzne i zewnętrzne zespołu.'],
+    '10': ['img/mot-reiss.svg', '16 pragnień Reissa — natężenie, nie typ.'],
+    '11': ['img/mot-lancuch.svg', 'Pięć ogniw decyzji zakupowej.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
