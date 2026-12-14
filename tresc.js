@@ -91,7 +91,7 @@ window.ACADEMY = {
             { t: 'p', v: 'W praktyce klient mówi najczęściej o funkcjonalnym, bo to bezpieczne. Emocjonalny pojawia się dopiero, gdy poczuje, że nie oceniasz. Pytanie, które otwiera ten poziom: <b>„Co się stanie, jeśli to zostanie tak, jak jest?”</b> — a potem cisza.' },
             { t: 'scene', title: 'Scenka: poziom drugi', lines: [
               { who: 'Klient', cls: 'k', text: 'Ile to da oszczędności?' },
-              { who: 'Handlowiec', cls: 'c', text: 'Około 40 tysięcy rocznie. A gdyby pan policzył czas, który dziś idzie na pilnowanie rachunków i dostawców?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Około 40 tysięcy rocznie. A gdyby pan policzył czas, który dziś idzie na pilnowanie rozliczeń i dostawców?' },
               { who: 'Klient', cls: 'k', text: 'To jest właśnie problem. W zeszłym roku przez awarię staliśmy trzy dni.' },
               { who: 'Handlowiec', cls: 'c', text: 'Trzy dni przestoju to więcej niż cała roczna oszczędność. Porozmawiajmy o zasilaniu awaryjnym.' }
             ], note: 'Oszczędność była argumentem wejściowym. Decyzja zapadnie na poziomie spokoju.' }
@@ -103,7 +103,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Które pytanie najszybciej wydobywa potrzebę emocjonalną?',
-            opts: ['„Jaki macie budżet?”', '„Co się stanie, jeśli przez rok nic się nie zmieni?”', '„Ile kWp potrzebujecie?”', '„Kiedy chcecie podpisać?”'],
+            opts: ['„Jaki macie budżet?”', '„Co się stanie, jeśli przez rok nic się nie zmieni?”', '„Ile stanowisk potrzebujecie?”', '„Kiedy chcecie podpisać?”'],
             a: 1,
             why: 'Pytanie o konsekwencję braku zmiany przenosi rozmowę z parametrów na obawę. Budżet i termin to pytania proceduralne, nie diagnostyczne.'
           }
@@ -250,7 +250,7 @@ window.ACADEMY = {
               ['Wiara', '„Co musiałoby się stać, żeby pan uwierzył, że to zadziała u was?”'],
               ['Bezpieczeństwo', '„Czego potrzebuje pan, żeby czuć się bezpiecznie z tą decyzją?”']
             ] },
-            { t: 'psy', v: '<b>Najczęstsza awaria łańcucha:</b> handlowiec przeskakuje z ogniwa pierwszego do czwartego. Klient mówi „coś jest nie tak z rachunkami”, a handlowiec od razu pokazuje rozwiązanie. Klient wtedy nie kupuje, bo nie zdążył nazwać problemu ani policzyć jego kosztu — a bez tego rozwiązanie jest tylko propozycją.' },
+            { t: 'psy', v: '<b>Najczęstsza awaria łańcucha:</b> handlowiec przeskakuje z ogniwa pierwszego do czwartego. Klient mówi „coś jest nie tak z rozliczeniami”, a handlowiec od razu pokazuje rozwiązanie. Klient wtedy nie kupuje, bo nie zdążył nazwać problemu ani policzyć jego kosztu — a bez tego rozwiązanie jest tylko propozycją.' },
             { t: 'warn', v: '<b>Nie da się pominąć ogniwa trzeciego.</b> Jeśli klient nie widzi kosztu bezczynności, każda oferta będzie droga. To tam, a nie w cenie, leży większość oporu.' }
           ],
           key: [
