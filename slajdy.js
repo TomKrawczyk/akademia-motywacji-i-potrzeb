@@ -22,3 +22,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Motywacja jest projektowalna', quote: 'Nie da się zmotywować drugiego człowieka. Można usunąć przeszkody i dać uznanie — reszta należy do niego.', n: 'Zamknięcie: odpowiedzialność za własną motywację jest częścią dorosłej pracy, ale odpowiedzialność za warunki jest twoja.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[1].fig = 'img/mot-lancioni.svg';
+window.SLIDES.slides[1].cap = 'Czynniki wewnętrzne i zewnętrzne — lider łączy obie grupy.';
+window.SLIDES.slides[4].fig = 'img/mot-reiss.svg';
+window.SLIDES.slides[4].cap = '16 pragnień: natężenie, nie typ. Cztery wyróżnione to najczęstsze języki w B2B.';
+window.SLIDES.slides[6].fig = 'img/mot-lancuch.svg';
+window.SLIDES.slides[6].cap = 'Pięć ogniw decyzji. Pominięcie trzeciego czyni każdą ofertę drogą.';
