@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Motywacji i Potrzeb</title>
+    <link>https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Motywacji i Potrzeb. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/img/cover.png</url><title>Akademia Motywacji i Potrzeb</title><link>https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Co naprawdę popycha ludzi</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/01-co-naprawde-popycha-ludzi.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/01-co-naprawde-popycha-ludzi.mp3" length="1123163" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Klasyczne teorie potrzeb — i ich granice</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/02-klasyczne-teorie-potrzeb-i-ich-granice.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/02-klasyczne-teorie-potrzeb-i-ich-granice.mp3" length="1099371" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Od potrzeby do zakupu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/03-od-potrzeby-do-zakupu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/03-od-potrzeby-do-zakupu.mp3" length="1122390" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Szesnaście pragnień Reissa</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/04-szesnascie-pragnien-reissa.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/04-szesnascie-pragnien-reissa.mp3" length="1185565" type="audio/mpeg"/>
+      <itunes:duration>2:28</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · Reiss w sprzedaży: język korzyści</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/05-reiss-w-sprzedazy-jezyk-korzysci.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/05-reiss-w-sprzedazy-jezyk-korzysci.mp3" length="1127589" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Reiss w zespole: dobór i motywatory</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/06-reiss-w-zespole-dobor-i-motywatory.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/06-reiss-w-zespole-dobor-i-motywatory.mp3" length="1233957" type="audio/mpeg"/>
+      <itunes:duration>2:34</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Łańcuch potrzeb: od dyskomfortu do decyzji</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/07-ancuch-potrzeb-od-dyskomfortu-do-decyzji.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/07-ancuch-potrzeb-od-dyskomfortu-do-decyzji.mp3" length="1255469" type="audio/mpeg"/>
+      <itunes:duration>2:37</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Zespół: od motywacji do planu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/08-zespo-od-motywacji-do-planu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/08-zespo-od-motywacji-do-planu.mp3" length="1213024" type="audio/mpeg"/>
+      <itunes:duration>2:32</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Lancioni: zespół jako system zaspokajania potrzeb</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/09-lancioni-zespo-jako-system-zaspokajania-potrzeb.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/09-lancioni-zespo-jako-system-zaspokajania-potrzeb.mp3" length="1464948" type="audio/mpeg"/>
+      <itunes:duration>3:03</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Reiss: szesnaście pragnień w praktyce handlowej</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/10-reiss-szesnascie-pragnien-w-praktyce-handlowej.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/10-reiss-szesnascie-pragnien-w-praktyce-handlowej.mp3" length="1358770" type="audio/mpeg"/>
+      <itunes:duration>2:50</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Profil pragnień a decyzja zakupowa</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/11-profil-pragnien-a-decyzja-zakupowa.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/11-profil-pragnien-a-decyzja-zakupowa.mp3" length="1246820" type="audio/mpeg"/>
+      <itunes:duration>2:36</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Reiss i Lancioni w zespole: dopasowanie zadań</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/12-reiss-i-lancioni-w-zespole-dopasowanie-zadan.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/12-reiss-i-lancioni-w-zespole-dopasowanie-zadan.mp3" length="1215343" type="audio/mpeg"/>
+      <itunes:duration>2:32</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>13 · Motywacja, która się nie wypala</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/13-motywacja-ktora-sie-nie-wypala.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-motywacji-i-potrzeb/dist/audio/13-motywacja-ktora-sie-nie-wypala.mp3" length="1159266" type="audio/mpeg"/>
+      <itunes:duration>2:25</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 13 akademii Akademia Motywacji i Potrzeb, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
